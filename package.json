@@ -12,6 +12,7 @@
     "test:slow": "playwright test --config playwright.slow.config.ts"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "image-size": "^2.0.4",
     "lenis": "^1.3.26",
     "next": "16.4.5",
