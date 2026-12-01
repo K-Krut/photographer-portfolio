@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
+import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/Header";
 import { InputModality } from "@/components/InputModality";
 import { NavigationHistory } from "@/components/NavigationHistory";
@@ -42,6 +43,7 @@ export default async function LocaleLayout({
         <SmoothScroll />
         <NavigationHistory />
         <InputModality />
+        <Analytics />
       </body>
     </html>
   );
